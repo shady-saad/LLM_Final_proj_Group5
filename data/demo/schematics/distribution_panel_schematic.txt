@@ -1,0 +1,10 @@
+SCHEMATIC: DISTRIBUTION PANEL
+
+Components:
+- CB-12
+- SR-12
+- FEEDER_BRANCH_EAST
+
+Cross references:
+- Breaker trip response is linked to Procedure 3.1 in the distribution operations manual.
+

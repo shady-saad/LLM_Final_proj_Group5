@@ -1,0 +1,14 @@
+Section 3
+Distribution Recovery
+
+Procedure 3.1: Responding to Feeder Breaker Trip on Panel CB-12
+Estimated time: 14 minutes
+1. Verify panel CB-12 status and confirm whether the breaker trip coincides with restart load transfer.
+2. Isolate the affected feeder branch and check signal relay SR-12.
+3. Re-close only after confirming no sustained downstream fault; otherwise escalate.
+
+Section 4
+Breaker Reset Notes
+
+Repeated breaker trips after restart usually indicate downstream overload or relay mismatch.
+

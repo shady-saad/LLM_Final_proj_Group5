@@ -1,0 +1,31 @@
+[project]
+name = "station-troubleshooter"
+version = "0.1.0"
+description = "LLM-assisted troubleshooting prototype for large-scale station operations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.116.0,<1.0.0",
+  "httpx>=0.28.0,<1.0.0",
+  "pydantic>=2.11.0,<3.0.0",
+  "rich>=14.0.0,<15.0.0",
+  "typer>=0.16.0,<1.0.0",
+  "uvicorn>=0.35.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4.0,<9.0.0",
+]
+
+[project.scripts]
+station-dev = "station_troubleshooter.devcli:app"
+station-api = "station_troubleshooter.api.server:run"
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,11 @@
+SCHEMATIC: COOLING LOOP A
+
+Components:
+- PUMP_BANK_A
+- P-14 pressure gauge
+- RL-07 return line
+- ALARM_LOOP_COOLING
+
+Cross references:
+- Pressure alarm recovery is linked to Procedure 2.4 in the cooling system manual.
+

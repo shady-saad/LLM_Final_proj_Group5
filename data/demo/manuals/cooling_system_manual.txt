@@ -1,0 +1,18 @@
+Chapter 1
+Cooling System Overview
+
+The cooling loop protects pump banks, pressure regulators, and return lines.
+
+--- PAGE ---
+Chapter 2
+Pressure Alarms
+
+Procedure 2.4: Responding to Cooling Pressure Drop After Restart
+Estimated time: 18 minutes
+1. Verify whether pump bank A restarted successfully and inspect pressure gauge P-14.
+2. Check valve alignment on return line RL-07 and confirm alarm continuity.
+3. If pressure continues falling after 2 minutes, escalate to the station supervisor and consult the full manual.
+
+Additional notes:
+Pump bank A faults often appear with cooling alarms and pressure drop after restart.
+
